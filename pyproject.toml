@@ -1,0 +1,25 @@
+[project]
+name = "virtuosonet"
+version = "0.1.0"
+requires-python = "==3.10.*"
+dependencies = [
+    "torch==2.0.0",
+    "pretty-midi",
+    "numpy==1.26.4",
+    "omegaconf",
+    "scikit-learn",
+    "pandas",
+    "tqdm",
+    "matplotlib",
+    "plotly",
+    "lxml",
+    "huggingface-hub",
+]
+
+[[tool.uv.index]]
+name = "pytorch"
+url = "https://download.pytorch.org/whl/cu118"
+explicit = true
+
+[tool.uv.sources]
+torch = [{ index = "pytorch" }]
