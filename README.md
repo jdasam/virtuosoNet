@@ -130,4 +130,10 @@ If you use the **graph-based score encoding**, please also cite the ICML 2019 pa
 
 ---
 
+## License
+
+The code and the pretrained weights are released under the [Apache License 2.0](LICENSE).
+
+---
+
 Contact: dasaem.jeong@gmail.com
